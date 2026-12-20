@@ -1,12 +1,14 @@
 <div align="center">
 
-<!-- Minimalist dark-slate banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:154d78,100:0f172a&height=160&section=header&text=Mohamed%20Asif%20S&fontSize=44&fontColor=f8fafc&fontAlignY=38&desc=AI%20%26%20Backend%20Engineer%20%C2%B7%20Distributed%20Systems%20%C2%B7%20Cloud%20%26%20Edge&descAlignY=62&descSize=16&descColor=cbd5e1" width="100%" alt="Mohamed Asif S banner" />
+<!-- Self-hosted dark-slate SVG banner (zero external outage risk) -->
+<img src="assets/banner.svg" width="100%" alt="Mohamed Asif S — AI & Backend Engineer" />
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-mohamedasifs.tech-154D78?style=flat-square&logo=googlechrome&logoColor=white)](https://mohamedasifs.tech)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-MohamedAsifSCode-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/MohamedAsifSCode/)
-[![Email](https://img.shields.io/badge/Email-maasifar%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:maasifar@gmail.com)
-[![X](https://img.shields.io/badge/X-%40codeSaver10-111827?style=flat-square&logo=x&logoColor=white)](https://x.com/codeSaver10)
+<p align="center">
+  <a href="https://mohamedasifs.tech"><img height="30" src="https://cdn-icons-png.flaticon.com/512/1006/1006771.png" alt="Portfolio"></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/MohamedAsifSCode/"><img height="30" src="https://raw.githubusercontent.com/8bithemant/8bithemant/master/linkedin.png?raw=true" alt="LinkedIn"></a>&nbsp;&nbsp;&nbsp;
+  <a href="mailto:maasifar@gmail.com"><img height="30" src="https://th.bing.com/th/id/OIP.9sT4UWsRfFiy6vPydv3_-QHaHO?pid=ImgDet&rs=1" alt="Email"></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://x.com/codeSaver10"><img height="30" src="https://cdn-icons-png.flaticon.com/256/3488/3488290.png" alt="X"></a>
+</p>
 
 </div>
 
@@ -67,12 +69,12 @@ AI and Backend Engineer based in **Karur, Tamil Nadu, India**, focused on buildi
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=MohamedAsifS&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" alt="GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohamedAsifS&layout=compact&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" alt="Top Languages" />
+<img height="170" src="https://streak-stats.demolab.com?user=MohamedAsifS&theme=github-dark-blue&hide_border=true&background=0d1117&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff" alt="GitHub Streak" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohamedAsifS&layout=compact&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" alt="Most Used Languages" />
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=MohamedAsifS&bg_color=0d1117&color=c9d1d9&line=58a6ff&point=f8fafc&area=true&area_color=154d78&hide_border=true" width="100%" alt="Contribution Graph" />
+<img src="https://ghchart.rshah.org/58a6ff/MohamedAsifS" width="100%" alt="Mohamed Asif S Contribution Graph" />
 
 </div>
 

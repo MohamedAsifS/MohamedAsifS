@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" role="img" aria-label="Mohamed Asif S - AI and Backend Engineer">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="50%" stop-color="#154d78"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.20"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#58a6ff" stop-opacity="0.15"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="220" rx="14" fill="url(#bg)"/>
+  <path d="M0,165 C220,120 420,210 680,158 C900,115 1060,185 1200,150 L1200,220 L0,220 Z" fill="url(#wave)"/>
+  <path d="M0,185 C260,155 500,215 760,175 C970,145 1100,200 1200,178 L1200,220 L0,220 Z" fill="#0d1117" fill-opacity="0.45"/>
+  <circle cx="140" cy="52" r="2" fill="#93c5fd" fill-opacity="0.6"/>
+  <circle cx="1040" cy="68" r="2.5" fill="#93c5fd" fill-opacity="0.5"/>
+  <circle cx="980" cy="36" r="1.5" fill="#e0f2fe" fill-opacity="0.7"/>
+  <circle cx="230" cy="112" r="1.5" fill="#e0f2fe" fill-opacity="0.5"/>
+  <text x="600" y="96" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="48" font-weight="700" fill="#f8fafc" letter-spacing="0.5">Mohamed Asif S</text>
+  <text x="600" y="138" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="20" font-weight="400" fill="#cbd5e1" letter-spacing="0.8">AI &amp; Backend Engineer  &#183;  Distributed Systems  &#183;  Cloud &amp; Edge</text>
+</svg>
