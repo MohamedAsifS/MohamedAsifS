@@ -1,14 +1,11 @@
 <div align="center">
 
-<!-- Self-hosted dark-slate SVG banner (zero external outage risk) -->
-<img src="assets/banner.svg" width="100%" alt="Mohamed Asif S — AI & Backend Engineer" />
+<!-- Self-hosted 3D dark-obsidian banner -->
+<img src="assets/banner.jpg" width="100%" alt="Mohamed Asif S — AI & Backend Engineer" />
 
-<p align="center">
-  <a href="https://mohamedasifs.tech"><img height="30" src="https://cdn-icons-png.flaticon.com/512/1006/1006771.png" alt="Portfolio"></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/MohamedAsifSCode/"><img height="30" src="https://raw.githubusercontent.com/8bithemant/8bithemant/master/linkedin.png?raw=true" alt="LinkedIn"></a>&nbsp;&nbsp;&nbsp;
-  <a href="mailto:maasifar@gmail.com"><img height="30" src="https://th.bing.com/th/id/OIP.9sT4UWsRfFiy6vPydv3_-QHaHO?pid=ImgDet&rs=1" alt="Email"></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://x.com/codeSaver10"><img height="30" src="https://cdn-icons-png.flaticon.com/256/3488/3488290.png" alt="X"></a>
-</p>
+<br/>
+
+<p align="center"><a href="https://mohamedasifs.tech"><img src="assets/icon-portfolio.svg" width="32" height="32" alt="Portfolio" /></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.linkedin.com/in/MohamedAsifSCode/"><img src="assets/icon-linkedin.svg" width="32" height="32" alt="LinkedIn" /></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="mailto:maasifar@gmail.com"><img src="assets/icon-email.svg" width="32" height="32" alt="Email" /></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://x.com/codeSaver10"><img src="assets/icon-x.svg" width="32" height="32" alt="X" /></a></p>
 
 </div>
 
