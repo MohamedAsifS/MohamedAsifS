@@ -28,6 +28,7 @@ AI and Backend Engineer based in **Karur, Tamil Nadu, India**, focused on buildi
 | :--- | :--- | :--- |
 | **Secure Database — Remote PostgreSQL MCP Server**<br/>Multi-user MCP server with Supabase OAuth, 7 user-scoped tools, SQLGlot AST validation, read-only transactions, Fernet-encrypted credentials, and DNS-pinned SSRF protection. | FastAPI · FastMCP · PostgreSQL · SQLGlot · React · AWS ECS · Cloudflare Tunnel | [Live Site](https://mcp.mohamedasifs.tech) · [Showcase Repo](https://github.com/MohamedAsifS/secure-database-mcp) |
 | **LeetRevise — Chrome Extension & Sync Backend**<br/>Manifest V3 extension using `MAIN`/`ISOLATED` script worlds to capture Accepted verdicts without polling, syncing across 30+ languages via FastAPI, rotating JWTs, and atomic PostgreSQL idempotency. | Chrome MV3 · JavaScript · FastAPI · PostgreSQL · GitHub OAuth · Docker | [Web Store](https://chromewebstore.google.com/detail/leetrevise/gigpcnianepfkkeohokfdbcgeggmdgnk) · [Showcase Repo](https://github.com/MohamedAsifS/leetrevise-extension) |
+| **Legal RAG Citation API**<br/>FastAPI RAG backend for Indian legal judgments using PyMuPDF chunking, `all-MiniLM-L6-v2` embeddings, FAISS similarity search, and citation-grounded DeepSeek-V3 responses. | FastAPI · FAISS · SentenceTransformers · LangChain · DeepSeek-V3 | [Repo](https://github.com/MohamedAsifS/legal-rag-citation-api) |
 
 <details>
 <summary><strong>Explore Technical Architecture Highlights</strong></summary>
