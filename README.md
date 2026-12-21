@@ -1,7 +1,7 @@
 <div align="center">
 
-<!-- Self-hosted 3D dark-obsidian banner -->
-<img src="assets/banner.jpg" width="100%" alt="Mohamed Asif S — AI & Backend Engineer" />
+<!-- Self-hosted Three.js 3D animated dark-obsidian banner -->
+<img src="assets/banner-3d.webp" width="100%" alt="Mohamed Asif S — AI & Backend Engineer" />
 
 <br/>
 
@@ -71,7 +71,11 @@ AI and Backend Engineer based in **Karur, Tamil Nadu, India**, focused on buildi
 
 <br/>
 
-<img src="https://ghchart.rshah.org/58a6ff/MohamedAsifS" width="100%" alt="Mohamed Asif S Contribution Graph" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MohamedAsifS/MohamedAsifS/output/profile-3d-contrib/profile-night-view.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MohamedAsifS/MohamedAsifS/output/profile-3d-contrib/profile-green-animate.svg" />
+  <img src="https://raw.githubusercontent.com/MohamedAsifS/MohamedAsifS/output/profile-3d-contrib/profile-night-view.svg" width="100%" alt="Mohamed Asif S 3D Contribution Skyline" />
+</picture>
 
 </div>
 
