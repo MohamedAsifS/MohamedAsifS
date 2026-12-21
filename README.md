@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Self-hosted Three.js 3D animated dark-obsidian banner -->
-<img src="assets/banner-3d-v2.webp" width="100%" alt="Mohamed Asif S — AI & Backend Engineer" />
+<img src="assets/banner-3d-v3.webp" width="100%" alt="Mohamed Asif S — AI & Backend Engineer" />
 
 <br/>
 
